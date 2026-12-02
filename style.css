@@ -3,6 +3,14 @@
     padding: 0px;
 }
 
+h1{
+    font-size: 63px;
+    font-family: sans-serif;
+    line-height: 60px;
+    color: #2E2F35;
+    text-align: center;
+}
+
 /*  this section for navbar  */ /*! not finished */
 
 nav{
@@ -63,9 +71,9 @@ a {
     cursor: pointer;
 }
 
-/*  this section for main  */
+/*  this section for home page  */
 
-main {
+.home-page {
     display: flex;
     background-color: #daf0ef;
     min-height: 100vh;
@@ -80,12 +88,11 @@ main {
     gap: 25px;
 }
 
-.main-left h1{
+.main-left h3{
     font-size: 70px;
     font-family: sans-serif;
     line-height: 90px;
     color: #2E2F35;
-    /* todo: word favorite not finished */
 }
 
 .handwritten
@@ -135,12 +142,213 @@ main {
 
 .main-right {
     flex: 1;
+    min-width: 0;
+    position: relative;
     overflow: hidden;
 }
 
-.main-right img{
+.main-right img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: center;
+} 
+
+/*  this section for brands  */
+
+.brands{
+    padding: 7% 0% 7% 0%;
+    display: flex;
+    flex-direction: column;
+    gap: 58px;
+}
+
+.brands .row{
+    display: flex;
+    justify-content: center;
+    gap: 64px;
+}
+
+/*  this section for works  */
+
+.works{
+    background-color: #F3FAFA;
+    padding: 5% 0% 5% 0%;
+    display: flex;
+    flex-direction: column;
+    gap: 58px;
+}
+
+.works .flex{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+
+.works h2 {
+    font-size: 63px;
+    font-family: sans-serif;
+    color: black;
+    text-align: center;
+}
+
+.works p {
+    color: #58595D;
+    font-family: sans-serif;
+    font-size: 14px;
+    text-align: center;
+    line-height: 22px;
+}
+
+/*  this section for cinch  */
+
+.cinch {
+    background-color: #FDF3EA;
+    padding: 5% 0;
+}
+
+.cinch h2 {
+    font-family: sans-serif;
+    font-size: 48px;
+    line-height: 52px;
+    letter-spacing: -0.03em;
+    color: #2E2F35;
+    text-align: center;
+}
+
+.cinch_card {
+    padding: 48px 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.card_right {
+    width: 90%;
+    display: flex;
+    align-items: flex-end;
+}
+
+.cinch_card h3 {
+    font-family: sans-serif;
+    font-size: 44px;
+    line-height: 48px;
+    letter-spacing: -0.04em;
+    color: #2E2F35;
+    padding-right: 5%;
+}
+
+.cinch__text {
+    font-family: sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    color: #58595D;
+    padding-right: 5%;
+}
+
+.testimonial__card {
+    position: relative;
+    width: 100%;
+    max-width: 434px;
+    padding: 32px 28px 20px;
+    border: 2px solid #D9D2CC;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.testimonial__mark {
+    position: absolute;
+    top: -14px;
+    left: 28px;
+    height: 28px;
+    padding: 0 10px;
+    background-color: var(--bg);
+    color: #FF6D2C;
+    font-family: Georgia, serif;
+    font-size: 56px;
+    line-height: 1;
+    overflow: hidden;
+}
+
+.testimonial__quote {
+    font-family: sans-serif;
+    font-style: italic;
+    font-size: 13px;
+    line-height: 25px;
+    color: #4A4B52;
+}
+
+.testimonial__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.testimonial__author {
+    font-family: sans-serif;
+    font-size: 11px;
+    color: #A89F99;
+}
+
+.testimonial__logo {
+    height: 18px;
+    width: auto;
+}
+
+/*  this section for card  */
+
+.make {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 70px 20px;
+}
+
+.make h1{
+    padding-bottom: 5%;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    width: 70%;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card {
+    width: 100%;
+    min-height: 290px;
+    box-sizing: border-box;
+    padding: 42px 20px;
+    border-radius: 10px;
+}
+
+.card h2{
+    color: black;
+    text-align: center;
+    padding: 48px 0px 10px 0px;
+    font-family: sans-serif;
+    font-size: 28px;
+}
+
+.card p{
+    font-family: sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    color: #58595D;
+    padding-right: 5%;
+    text-align: center;
+}
+
+.card img {
     display: block;
+    margin: 0 auto;
 }
