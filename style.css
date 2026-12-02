@@ -168,7 +168,7 @@ a {
 .brands .row{
     display: flex;
     justify-content: center;
-    gap: 64px;
+    gap: 30px;
 }
 
 /*  this section for works  */
@@ -268,7 +268,7 @@ a {
     left: 28px;
     height: 28px;
     padding: 0 10px;
-    background-color: var(--bg);
+    background-color: #FDF3EA;
     color: #FF6D2C;
     font-family: Georgia, serif;
     font-size: 56px;
@@ -317,7 +317,6 @@ a {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
-    width: 70%;
     margin: 0 auto;
     padding: 0;
     box-sizing: border-box;
