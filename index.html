@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
     <title>PostPilot</title>
     <link rel="stylesheet" href="./style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,14 +13,29 @@
 <body>
     <nav>
         <div class="nav-logo">
-            <img src="./img/nav-logo.png" />
+            <a href="#"><img src="./img/nav-logo.png" alt="PostPilot"></a>
         </div>
         <div class="nav-content">
             <ul>
-                <a href="#">Resources</a>
-                <a href="#">Success stories</a>
-                <a href="#">Company</a>
-                <a href="#">Pricing</a>
+                <li class="has-dropdown">
+                    <a href="#insight">Resources</a>
+                    <ul class="dropdown">
+                        <li><a href="#insight">Blog</a></li>
+                        <li><a href="#insight">Direct Mail Academy</a></li>
+                        <li><a href="#PostPilot">Reviews</a></li>
+                    </ul>
+                </li>
+                <li><a href="#obvi">Success stories</a></li>
+                <li class="has-dropdown">
+                    <a href="#footer">Company</a>
+                    <ul class="dropdown">
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Career</a></li>
+                        <li><a href="#footer">Contact us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </li>
+                <li><a href="#try">Pricing</a></li>
             </ul>
             <div class="nav-btns">
                 <button class="nav-btn-1">Login</button>
@@ -27,6 +43,7 @@
             </div>
         </div>
     </nav>
+
     <main>
         <section id="home-page" class="home-page">
             <div class="main-left">
@@ -36,38 +53,40 @@
                     <button>TRY IT RISK-FREE</button>
                     <div class="rating">
                         <div class="stars">
-                            <img src="icons/star.png" alt="">
-                            <img src="icons/star.png" alt="">
-                            <img src="icons/star.png" alt="">
-                            <img src="icons/star.png" alt="">
-                            <img src="icons/star.png" alt="">
+                            <img src="./icons/star.png" alt="">
+                            <img src="./icons/star.png" alt="">
+                            <img src="./icons/star.png" alt="">
+                            <img src="./icons/star.png" alt="">
+                            <img src="./icons/star.png" alt="">
                         </div>
                         <p>5.0 Shopify Rating</p>
                     </div>
                 </div>
             </div>
             <div class="main-right">
-                <img src="img/main-img.png" />
+                <img src="./img/main-img.png" alt="PostPilot postcards">
             </div>
         </section>
+
         <section id="brands" class="brands">
             <h1>Trusted by thousands <br> of top DTC <span class="handwritten">brands.</span></h1>
-            <div class="row">
-                <img src="./img/row1.png" />
-                <img src="./img/row2.png" />
-                <img src="./img/row3.png" />
-                <img src="./img/row4.png" />
+            <div class="brands__row">
+                <img src="./img/row1.png" alt="">
+                <img src="./img/row2.png" alt="">
+                <img src="./img/row3.png" alt="">
+                <img src="./img/row4.png" alt="">
             </div>
         </section>
+
         <section id="works" class="works">
             <h1>Why use direct mail?<br>It <span class="handwritten">works</span> like crazy.</h1>
-            <div class="flex">
+            <div class="works__row">
                 <div>
                     <h2>28X</h2>
-                    <p>Higher response rate than email<br> & digital</p>
+                    <p>Higher response rate than email<br> &amp; digital</p>
                 </div>
                 <div>
-                    <img src="./img/work.png" />
+                    <img src="./img/work.png" alt="">
                     <p>Your messages get read</p>
                 </div>
                 <div>
@@ -76,14 +95,16 @@
                 </div>
             </div>
         </section>
+
         <section id="cinch" class="cinch">
             <h2>
                 PostPilot makes it a <span class="handwritten">cinch</span> to<br>send personalized,
                 profit-<br>generating postcards.
             </h2>
-            <div class="cinch_card">
-                <h3><span class="handwritten">Powerful</span><br>acquisition<br>& retention</h3>
-                <p class="cinch__text">Send one-off or triggered campaigns to customers<br>& prospects. Target email
+
+            <div class="cinch__card">
+                <h3><span class="handwritten">Powerful</span><br>acquisition<br>&amp; retention</h3>
+                <p class="cinch__text">Send one-off or triggered campaigns to customers<br>&amp; prospects. Target email
                     leads with MailMatch™.</p>
                 <div class="testimonial__card">
                     <span class="testimonial__mark">“</span>
@@ -95,10 +116,10 @@
                     </div>
                 </div>
             </div>
-            <div class="cinch_card card_right">
-                <h3 class="cinch__heading"><span class="handwritten handwritten--big">Fight back</span> against
-                    iOS<br>
-                    updates, jacked-up<br> CPCs & spam folders</h3>
+
+            <div class="cinch__card cinch__card--right">
+                <h3><span class="handwritten">Fight back</span> against iOS<br>
+                    updates, jacked-up<br> CPCs &amp; spam folders</h3>
                 <p class="cinch__text">Deliver your message to all of your customers — for less than<br> the cost of a
                     click.</p>
                 <div class="testimonial__card">
@@ -106,17 +127,18 @@
                     <p class="testimonial__quote">PostPilot is our new weapon against sinking email engagement and
                         rising<br> PPC costs. The results and ROI have been outstanding. It’s now one of<br> our core
                         marketing
-                        channels to increase acquisition & LTV.
+                        channels to increase acquisition &amp; LTV.
                     </p>
                     <div class="testimonial__footer">
                         <span class="testimonial__author">Leah Keith, GM</span>
-                        <img class="testimonial__logo" src="./img/overlander.png" alt="overlander logo">
+                        <img class="testimonial__logo" src="./img/overlander.png" alt="Overlander logo">
                     </div>
                 </div>
             </div>
-            <div class="cinch_card">
+
+            <div class="cinch__card">
                 <h3>Done for <span class="handwritten">your</span></h3>
-                <p class="cinch__text">From design & strategy to stamp-licking, our ecom<br> experts help you every step
+                <p class="cinch__text">From design &amp; strategy to stamp-licking, our ecom<br> experts help you every step
                     of the way.</p>
                 <div class="testimonial__card">
                     <span class="testimonial__mark">“</span>
@@ -126,50 +148,275 @@
                     </p>
                     <div class="testimonial__footer">
                         <span class="testimonial__author">Hollu Davies, Marketing Director</span>
-                        <img class="testimonial__logo" src="./img/paragon.png" alt="Obvi logo">
+                        <img class="testimonial__logo" src="./img/paragon.png" alt="Paragon logo">
                     </div>
                 </div>
             </div>
         </section>
+
         <section id="make" class="make">
             <h1>Everything your brand needs to <br><span class="handwritten">make your brand unforgettable</span></h1>
             <div class="cards">
-                <div class="card" style="background-color: #FDF3EA;">
-                    <img src="./img/card1.png" alt="Shopify" />
+                <div class="card card--peach">
+                    <img src="./img/card1.png" alt="Shopify integration">
                     <h2>Plug-and-play with<br>your stack</h2>
-                    <p>Native integrations provide seamless<br>segmentation, automation & tracking. No<br>clunky
+                    <p>Native integrations provide seamless<br>segmentation, automation &amp; tracking. No<br>clunky
                         spreadsheets.</p>
                 </div>
-                <div class="card" style="background-color: #E0F8F2;">
-                    <img src="./img/card2.png" alt="Shopify" />
+                <div class="card card--mint">
+                    <img src="./img/card2.png" alt="Autopilot campaigns">
                     <h2>Run Campaigns<br>on autopilot</h2>
                     <p>Ink profits while you sleep: Just set it and<br>forget it.</p>
                 </div>
-                <div class="card" style="background-color: #EEECFF;">
-                    <img src="./img/card3.png" alt="Shopify" />
+                <div class="card card--lavender">
+                    <img src="./img/card3.png" alt="ROI dashboard">
                     <h2>Real-time ROI dashboard</h2>
                     <p>Track performance of every postcard by<br>customer or discount code. Your CFO will<br>love it.
                     </p>
                 </div>
-                <div class="card" style="background-color: #F1F1F1;">
-                    <img src="./img/card4.png" alt="Shopify" />
+                <div class="card card--grey">
+                    <img src="./img/card4.png" alt="Handwritten cards">
                     <h2>Deliver WOW with *real*<br>handwritten cards</h2>
                     <p>Our proprietary robots use real pens and<br>ink for an unforgettable VIP touch.</p>
                 </div>
-                <div class="card" style="background-color: #FAEDED;">
-                    <img src="./img/card5.png" alt="Shopify" />
+                <div class="card card--pink">
+                    <img src="./img/card5.png" alt="Postage rates">
                     <h2>Plug-and-play with<br>your stack</h2>
                     <p>Unlike CPCs, postage rates don’t change<br>based on competition or who you’re<br>targeting.</p>
                 </div>
-                <div class="card" style="background-color: #D9F2F7;">
-                    <img src="./img/card6.png" alt="Shopify" />
+                <div class="card card--sky">
+                    <img src="./img/card6.png" alt="Concierge service">
                     <h2>Complimentary<br>concierge service</h2>
                     <p>DTC is in our DNA. Our pros will build your<br>strategy and custom designs using
                         battle-<br>tested best practices.</p>
                 </div>
             </div>
         </section>
+
+        <section id="launch" class="launch">
+            <h1>Fast launch. Fast results.<br><span class="handwritten">Here's how.</span></h1>
+            <ol class="steps">
+                <li class="step">
+                    <span class="step__number handwritten">01</span>
+                    <div class="step__content">
+                        <h2>Segment</h2>
+                    </div>
+                </li>
+                <li class="step">
+                    <span class="step__number handwritten">02</span>
+                    <div class="step__content">
+                        <h2>Design</h2>
+                    </div>
+                </li>
+                <li class="step active">
+                    <span class="step__number handwritten">03</span>
+                    <div class="step__content">
+                        <h2>Send</h2>
+                        <p>One-off announcements or automatically<br> triggered flows. Customers receive their<br>
+                            personalized
+                            cards within a week.</p>
+                    </div>
+                </li>
+                <li class="step">
+                    <span class="step__number handwritten">04</span>
+                    <div class="step__content">
+                        <h2>Convert</h2>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section id="PostPilot" class="PostPilot">
+            <h1>PostPilot is 🔥 for <span class="handwritten">DTC</span></h1>
+
+            <div class="tweets">
+                <div class="tweets__track">
+                    <article class="tweet">
+                        <header class="tweet__header">
+                            <img class="tweet__avatar" src="./img/pro1.png" alt="Baker">
+                            <div>
+                                <h3>Baker</h3>
+                                <span>@BakerUSA</span>
+                            </div>
+                            <img class="tweet__icon" src="./img/twitter.png" alt="Twitter">
+                        </header>
+                        <p>Direct mail works best if you layer in other channels. It can supercharge your results, and
+                            <strong>PostPilot</strong> will make it easy. Killer tool.
+                        </p>
+                    </article>
+
+                    <article class="tweet">
+                        <header class="tweet__header">
+                            <img class="tweet__avatar" src="./img/pro2.png" alt="Helen Guo">
+                            <div>
+                                <h3>Helen Guo</h3>
+                                <span>@HelenGuo_</span>
+                            </div>
+                            <img class="tweet__icon" src="./img/twitter.png" alt="Twitter">
+                        </header>
+                        <p>Been using <strong>PostPilot</strong> for years. Good for re-engagement. And you can get
+                            creative with messaging.</p>
+                    </article>
+
+                    <article class="tweet">
+                        <header class="tweet__header">
+                            <img class="tweet__avatar" src="./img/pro3.png" alt="Nathan Woods">
+                            <div>
+                                <h3>Nathan Woods</h3>
+                                <span>@HeisNathan</span>
+                            </div>
+                            <img class="tweet__icon" src="./img/twitter.png" alt="Twitter">
+                        </header>
+                        <p>We've done some rad winbacks to lapsed customers in the 90 days since purchase that have
+                            worked. The <strong>PostPilot</strong> team is one of my favs.</p>
+                    </article>
+
+                    <article class="tweet">
+                        <header class="tweet__header">
+                            <img class="tweet__avatar" src="./img/pro1.png" alt="Chris Lander">
+                            <div>
+                                <h3>Chris Lander</h3>
+                                <span>@chris_basis</span>
+                            </div>
+                            <img class="tweet__icon" src="./img/twitter.png" alt="Twitter">
+                        </header>
+                        <p>+1 for <strong>PostPilot</strong>. Have only done a few campaigns, but it's been wonderful.
+                            Their support is also top notch. Super helpful every time I set something up.</p>
+                    </article>
+                </div>
+            </div>
+
+            <a href="#" class="btn-risk-free">Try it risk-free</a>
+        </section>
+
+        <section id="obvi" class="obvi">
+            <div class="obvi__container">
+                <img class="obvi__image" src="./img/sec.png" alt="Obvi postcards">
+
+                <div class="obvi__content">
+                    <h2>How <span class="handwritten">Obvi</span> Drives<br>Profits with Hands-<br>Off
+                        Postcard<br>Campaigns</h2>
+                    <p>The 🚀 supplements brand wanted to offset high ad costs and reach dormant customers. They scored
+                        1000%+ ROIs.</p>
+
+                    <ul class="stats">
+                        <li><strong>1468%</strong><span>ROI</span></li>
+                        <li><strong>8.59%</strong><span>Conversion Rate</span></li>
+                        <li><strong>$73,457</strong><span>Sales Generated</span></li>
+                    </ul>
+
+                    <a href="#" class="btn-case">Read case study</a>
+
+                    <div class="logos">
+                        <img class="active" src="./img/obvi.png" alt="Obvi">
+                        <img src="./img/bullet.png" alt="Bulletproof">
+                        <img src="./img/boom.png" alt="Boom">
+                        <img src="./img/orbi.png" alt="Orbit Baby">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="try" class="try">
+            <div class="try__content">
+                <h2>Try PostPilot Risk-Free</h2>
+                <p>No contracts. No commitments. Guaranteed results.*</p>
+
+                <div class="try__actions">
+                    <a href="#" class="btn-case">Get started</a>
+                    <div class="rating">
+                        <span class="rating__stars">★★★★★</span>
+                        <span>5.0 Shopify Rating</span>
+                    </div>
+                </div>
+
+                <small>* for qualified brands with over $1m annual Shopify revenue.</small>
+            </div>
+
+            <img class="try__image" src="./img/try.png" alt="Hand holding a PostPilot postcard">
+        </section>
+
+        <section id="insight" class="insight">
+            <h2>Latest trends &amp; <span class="handwritten">insights</span></h2>
+
+            <div class="posts">
+                <article class="post">
+                    <img src="./img/inis1.png" alt="Low-cost campaigns for BFCM">
+                    <h3>3 Low-Cost Campaigns You Must Run to Win BFCM</h3>
+                </article>
+
+                <article class="post">
+                    <img src="./img/inis2.png" alt="Postcard marketing guide">
+                    <h3>Postcard Marketing: The Definitive Guide to High ROI [2022]</h3>
+                </article>
+
+                <article class="post">
+                    <img src="./img/inis3.png" alt="Thank you notes for ecommerce">
+                    <h3>The Ultimate Guide to Thank You Notes for Ecommerce</h3>
+                </article>
+            </div>
+        </section>
     </main>
+
+    <footer id="footer" class="footer">
+        <div class="footer__top">
+            <div class="footer__about">
+                <img src="./img/footer.png" alt="Eco friendly">
+                <p>Our paper is sourced from FSC-certified mills. We plant enough trees to more than double our paper
+                    usage.</p>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <ul class="footer__links">
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Partner program</a></li>
+                    <li><a href="#">Reviews</a></li>
+                    <li><a href="#">Career</a></li>
+                    <li><a href="#">Direct Mail Academy</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Success stories</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms &amp; conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__contact">
+                <h4>Contact</h4>
+                <a href="mailto:support@postpilot.com">
+                    <img src="./img/email.png" alt="Email">
+                    support@postpilot.com
+                </a>
+                <p>Printed with ❤️ at our facility in South Carolina.</p>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <div class="footer__brand">
+                <img src="./img/nav-logo.png" alt="PostPilot">
+                <p>© 2022 PostPilot, Inc. All rights reserved.</p>
+            </div>
+
+            <div class="footer__buttons">
+                <a href="#" class="btn-case">Login</a>
+                <a href="#" class="btn-risk-free">Try it for free</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const track = document.querySelector(".tweets__track");
+        const cards = [...track.children];
+        const setWidth = track.getBoundingClientRect().width;
+        const copies = Math.ceil(window.innerWidth / setWidth) + 1;
+
+        for (let i = 0; i < copies; i++) {
+            cards.forEach((card) => track.appendChild(card.cloneNode(true)));
+        }
+
+        track.style.setProperty("--shift", `${setWidth}px`);
+    </script>
 </body>
 
 </html>
